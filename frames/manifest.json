@@ -1,0 +1,22 @@
+{
+  "source": "Blue_Pepsi_can_floats_opened_202607082213.mp4",
+  "frameCount": 120,
+  "pattern": "frame-{:04d}.webp",
+  "desktop": {
+    "width": 1920,
+    "height": 1080,
+    "count": 120,
+    "bytes": 10291750,
+    "mb": 9.81
+  },
+  "mobile": {
+    "width": 960,
+    "height": 540,
+    "count": 120,
+    "bytes": 4093020,
+    "mb": 3.9
+  },
+  "scrollHeightVh": 650,
+  "fpsSource": 24,
+  "extractFps": 15
+}
